@@ -3,7 +3,7 @@ package br.edu.infnet.app;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 
-public class Pedido {
+public abstract class Pedido implements Rastreavel {
 	private String codigo;
 	private String cliente;
 	private int quantidade;
@@ -38,16 +38,34 @@ public class Pedido {
 		this.valor = valor;
 	}
 	
+	public abstract double calcularCustoTotal();
+	
+	public void processar() throws PedidoNaoProcessadoException {
+		
+		if(valor <= 0) {
+			throw new PedidoNaoProcessadoException("Pedido " + codigo + " NÃO possui um valor válido!");
+		}
+
+		if(endereco == null) {
+			throw new PedidoNaoProcessadoException("Pedido " + codigo + " NÃO possui um endereço válido!");
+		}
+
+		System.out.println("Pedido " + codigo + " foi processado com sucesso!");
+	}
+	
 	public void impressao() {
+		double custoTotal = calcularCustoTotal();
+		
 		System.out.printf(
-			"%-10s %-19s %-9s %-23s %5d   R$ %7.2f   %s%n",
+			"%-10s %-19s %-9s %-23s %5d   R$ %7.2f   %s - R$ %7.2f%n",
 			prioridade,
 			getDataCriacao(),
 			codigo,
 			cliente,
 			quantidade,
 			valor,
-			endereco
+			endereco,
+			custoTotal
 		);
 	}
 	
@@ -83,6 +101,10 @@ public class Pedido {
 	
 	public String getCodigo() {
 		return codigo;
+	}
+	
+	public double getValor() {
+		return valor;	
 	}
 	
 	public String getDataCriacao() {
