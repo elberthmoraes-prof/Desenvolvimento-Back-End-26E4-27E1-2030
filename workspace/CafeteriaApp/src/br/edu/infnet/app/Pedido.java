@@ -80,6 +80,10 @@ public abstract class Pedido implements Rastreavel {
 	public void setQuantidade(int quantidade) {
 		this.quantidade = quantidade;
 	}
+	
+	public int getQuantidade() {
+		return quantidade;
+	}
 
 	public void setValor(double valor) {
 		
@@ -93,6 +97,10 @@ public abstract class Pedido implements Rastreavel {
 
 	public void setPrioridade(Prioridade prioridade) {
 		this.prioridade = prioridade;
+	}
+	
+	public Prioridade getPrioridade() {
+		return prioridade;
 	}
 
 	public void setEndereco(Endereco endereco) {

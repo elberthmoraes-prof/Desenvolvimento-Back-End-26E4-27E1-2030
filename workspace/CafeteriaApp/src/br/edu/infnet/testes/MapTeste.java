@@ -120,6 +120,10 @@ public class MapTeste {
 
 			System.out.println("Aluno: " + aluno);
 		}
+		
+		for(Map.Entry<String, String> item : alunoPorCidade.entrySet()) {
+			System.out.println(item.getKey() + " - " + item.getValue());
+		}
 
 		// ========================================
 		// MAP → LIST
