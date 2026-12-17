@@ -16,6 +16,10 @@ public class PedidoExpresso extends Pedido {
 	public void setTaxaUrgencia(double taxaUrgencia) {
 		this.taxaUrgencia = taxaUrgencia;
 	}
+	
+	public double getTaxaUrgencia() {
+		return taxaUrgencia;
+	}
 
 	@Override
 	public double calcularCustoTotal() {

@@ -76,6 +76,10 @@ public abstract class Pedido implements Rastreavel {
 	public void setCliente(String cliente) {
 		this.cliente = cliente;
 	}
+	
+	public String getCliente() {
+		return cliente;
+	}
 
 	public void setQuantidade(int quantidade) {
 		this.quantidade = quantidade;

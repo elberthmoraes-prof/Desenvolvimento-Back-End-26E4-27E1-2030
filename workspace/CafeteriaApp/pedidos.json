@@ -1,0 +1,33 @@
+[ {
+  "tipo" : "Padrao",
+  "codigo" : "PED001",
+  "cliente" : "Fulvio",
+  "quantidade" : 10,
+  "valor" : 20.0,
+  "prioridade" : "PADRAO",
+  "taxaUrgencia" : 0.0
+}, {
+  "tipo" : "Padrao",
+  "codigo" : "PED002",
+  "cliente" : "Lucas",
+  "quantidade" : 15,
+  "valor" : 10.0,
+  "prioridade" : "LEVE",
+  "taxaUrgencia" : 0.0
+}, {
+  "tipo" : "Expresso",
+  "codigo" : "PED003",
+  "cliente" : "Elberth",
+  "quantidade" : 5,
+  "valor" : 30.0,
+  "prioridade" : "URGENTE",
+  "taxaUrgencia" : 0.0
+}, {
+  "tipo" : "Expresso",
+  "codigo" : "PED004",
+  "cliente" : "Allyson",
+  "quantidade" : 20,
+  "valor" : 5.0,
+  "prioridade" : "URGENTE",
+  "taxaUrgencia" : 0.0
+} ]
